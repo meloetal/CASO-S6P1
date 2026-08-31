@@ -247,7 +247,8 @@
     },
     {
       title: "Etapa 2 (Questão 4/6): Ecocardiografia e Tamponamento Cardíaco",
-      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><img src='image_6ea128_2.png' alt='Ecocardiograma - Derrame Pericárdico e Tamponamento'></div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
+      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><img src='![Uploading img_wq1.jpeg…]()
+' alt='Ecocardiograma - Derrame Pericárdico e Tamponamento'></div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
       options: [
         { text: "A) Pericardite aguda simples; mantida apenas com repouso domiciliar e analgésicos comuns.", correct: false },
         { text: "B) Tamponamento cardíaco obstrutivo grave; exige pericardiocentese de alívio urgente para restaurar o enchimento diastólico.", correct: true },
